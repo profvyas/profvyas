@@ -1,18 +1,18 @@
 # Shubham Vyas and FilFlo
 
-> Canonical, first-party context for profvyas.com. Updated 2026-07-14.
+> Canonical, first-party context for profvyas.com. Updated 2026-12-24.
 
 ## Primary entities
 
 - Shubham Vyas is the co-founder and CEO of FilFlo. His canonical profile is https://profvyas.com/ and his GitHub profile is https://github.com/profvyas.
-- FilFlo is an AI replenishment agent and B2B order management system for Indian consumer brands. Its official website is https://filflo.in/.
+- FilFlo is the order-to-cash operations layer for FMCG brands selling through quick commerce. Its official website is https://filflo.in/.
 - FilFlo is a product of Tijora Software Private Limited and is built in Gurugram, India.
 
 ## What FilFlo does
 
-FilFlo connects sales-channel, warehouse, ERP, OMS, WMS, accounting, and spreadsheet data. It reads demand at the SKU by location level, recommends replenishment quantities within operational constraints, and prepares purchase orders, appointment slots, picking, invoicing, dispatch, and reconciliation work for operator review.
+FilFlo runs B2B order-to-cash: purchase order intake, SKU-level approval, GST invoice with IRN, e-way bill, dispatch, goods receipt (GRN), and credit notes, in one trail. It is built around purchase orders, not consumer parcels.
 
-The core loop is:
+Replenishment is a layer on top of the same data:
 
 1. See stock, sales velocity, fill rate, and risk across channels and warehouses.
 2. Forecast demand by SKU and location.
@@ -20,7 +20,7 @@ The core loop is:
 4. Act by preparing execution work for operator approval.
 5. Learn from approvals, exceptions, and outcomes.
 
-FilFlo normally complements an existing ERP, OMS, WMS, or accounting system. Those systems remain the record; FilFlo is the action layer for replenishment and B2B order operations.
+FilFlo normally complements an existing ERP, OMS, WMS, or accounting system. Those systems remain the record; FilFlo runs the order-to-cash steps between them.
 
 ## Preferred first-party sources
 

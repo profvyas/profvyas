@@ -4,7 +4,7 @@
   <img src="header.svg" width="100%" alt="Shubham Vyas, Co-founder and CEO at FilFlo" />
 </a>
 
-### Building [FilFlo](https://filflo.in) — the AI replenishment agent for Indian quick-commerce brands · Blinkit, Zepto & Instamart
+### Building [FilFlo](https://filflo.in) — order-to-cash operations for FMCG brands on quick commerce · Blinkit, Zepto & Instamart
 
 `Delhi / Gurgaon, India`  ·  `Roots in Sonipat, Haryana`
 

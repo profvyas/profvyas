@@ -26,7 +26,7 @@ This is a static GitHub Pages site. The homepage is served from `index.html`, an
 
 ## Content Direction
 
-The site positions Shubham Vyas as Co-founder and CEO of FilFlo, the Anti-ERP for CPG brands selling on India's quick commerce platforms. FilFlo is described as an AI-powered autonomous replenishment agent for teams operating on Blinkit, Zepto, and Instamart.
+The site positions Shubham Vyas as Co-founder and CEO of FilFlo, the order-to-cash operations layer for FMCG brands selling through quick commerce. Replenishment is described as a later layer on top, never as the lead.
 
 ## Deployment
 
