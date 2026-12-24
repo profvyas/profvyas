@@ -1,4 +1,4 @@
-const CACHE_NAME = 'profvyas-entity-v3';
+const CACHE_NAME = 'profvyas-entity-v4';
 const urlsToCache = [
   '/',
   '/index.html',
